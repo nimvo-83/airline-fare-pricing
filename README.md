@@ -1,4 +1,4 @@
-# Airline Fare Pricing Across Routes and Cabin Classes
+# Analysis of Airfare Dynamics by Booking Lead Time Across Routes and Cabin Classes
 
 Economics I coursework by Nima Ansaripour, University of Tehran, first semester of 2024–25.
 
@@ -12,7 +12,7 @@ The main dataset contains 1,416 one-way fare observations, with 354 in each of f
 
 The report plots fares against days until departure, uses one-way ANOVA to compare mean fares across groups, and fits separate linear regressions for selected cabin and route groups. It considers weekday, peak travel dates, route distance and domestic or international status alongside booking lead time.
 
-The economy model implies a same-day fare roughly €240 higher than a fare booked 20 days ahead, holding its other predictors fixed. International first-class fares illustrate how much the pattern varies by route. Quotes to Reykjavík were nearly constant over much of the sample, while London fares showed a weekly pattern.
+The economy model estimates that a fare quoted on the day of departure is roughly €240 higher than one quoted 20 days before departure, holding its other predictors fixed. International first-class fares illustrate how much the pattern varies by route. Quotes to Reykjavík were nearly constant over much of the sample, while London fares showed a weekly pattern.
 
 The one-way quotes compare different departure dates as observed on one collection date. They cannot establish how the price of a specific flight changed as departure approached. They also capture asking prices, with no direct observations of purchases or passenger demand.
 
